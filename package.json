@@ -1,0 +1,20 @@
+{
+  "name": "task-program",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js"  
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dev-melo/task-program.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/dev-melo/task-program/issues"
+  },
+  "homepage": "https://github.com/dev-melo/task-program#readme"
+}
